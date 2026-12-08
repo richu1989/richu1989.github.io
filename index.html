@@ -3,186 +3,342 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The personal website of Richu Jose — HR, business operations, production planning coordination, quality systems, writing and connections.">
-  <meta name="theme-color" content="#101d2a">
-  <title>Richu Jose | People, Progress & Perspectives</title>
+  <meta name="description" content="Richu Jose — HR, People Operations, Quality Control, Planning and Business Operations professional with international exposure.">
+  <meta name="theme-color" content="#142c28">
+  <title>Richu Jose | People, Operations & Excellence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+      --ink: #1d302b;
+      --muted: #65736d;
+      --green: #24483d;
+      --green-2: #315d4d;
+      --gold: #b89a65;
+      --paper: #f7f6f1;
+      --white: #fffefa;
+      --line: #e5e6dd;
+      --soft: #edf1eb;
+      --shadow: 0 18px 55px rgba(28, 48, 41, .09);
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); line-height: 1.7; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 44px)); margin: 0 auto; }
+    .site-header { position: sticky; top: 0; z-index: 20; background: rgba(247,246,241,.94); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(229,230,221,.9); }
+    .nav-row { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { text-decoration: none; font: 700 23px var(--serif); letter-spacing: -.4px; white-space: nowrap; }
+    .brand span { color: var(--gold); }
+    nav { display: flex; align-items: center; justify-content: flex-end; gap: 23px; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: #4e5d56; font-size: 13px; font-weight: 600; transition: color .2s; }
+    nav a:hover { color: var(--green-2); }
+    nav .nav-cta { background: var(--green); color: white; padding: 10px 15px; border-radius: 5px; }
+    .hero { position: relative; overflow: hidden; color: white; background: radial-gradient(circle at 83% 15%, rgba(184,154,101,.22), transparent 28%), linear-gradient(120deg, #142c28, #25483d 68%, #315849); }
+    .hero:after { content: ""; position: absolute; width: 440px; height: 440px; border: 1px solid rgba(255,255,255,.10); border-radius: 50%; right: -130px; bottom: -260px; box-shadow: 0 0 0 55px rgba(255,255,255,.025), 0 0 0 110px rgba(255,255,255,.02); }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.45fr .7fr; gap: 55px; align-items: center; padding: 92px 0 100px; }
+    .eyebrow { color: #d8c39a; text-transform: uppercase; letter-spacing: 2.5px; font-size: 11px; font-weight: 700; }
+    h1,h2,h3,p { margin-top: 0; }
+    h1 { max-width: 740px; margin: 19px 0 22px; font: 600 clamp(42px, 6vw, 70px)/1.08 var(--serif); letter-spacing: -1.4px; }
+    .hero-lead { max-width: 700px; color: #e0e8e1; font-size: 17px; line-height: 1.85; }
+    .hero-actions { display: flex; gap: 13px; flex-wrap: wrap; margin-top: 30px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 18px; border-radius: 5px; text-decoration: none; font-size: 13px; font-weight: 700; transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); }
+    .button-light { background: #f4f0e7; color: var(--green); }
+    .button-outline { color: white; border: 1px solid rgba(255,255,255,.38); }
+    .portrait-frame { width: min(100%, 300px); aspect-ratio: 4/5; justify-self: end; border: 1px solid rgba(255,255,255,.24); padding: 10px; background: rgba(255,255,255,.08); box-shadow: var(--shadow); }
+    .portrait-frame img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; }
+    .portrait-note { color: #d8c39a; text-align: right; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; margin-top: 13px; }
+    .cred-strip { background: var(--white); border-bottom: 1px solid var(--line); }
+    .cred-grid { display: grid; grid-template-columns: repeat(4,1fr); }
+    .cred-item { padding: 23px 18px; border-right: 1px solid var(--line); }
+    .cred-item:first-child { padding-left: 0; }
+    .cred-item:last-child { border: 0; }
+    .cred-item strong { display: block; color: var(--green); font: 600 17px var(--serif); }
+    .cred-item span { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; }
+    section { padding: 88px 0; }
+    .section-kicker { color: #9b8050; font-size: 11px; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase; margin-bottom: 12px; }
+    .section-title { font: 600 clamp(31px, 4vw, 44px)/1.2 var(--serif); letter-spacing: -.5px; margin-bottom: 17px; }
+    .section-intro { max-width: 720px; color: var(--muted); font-size: 15px; }
+    .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 70px; align-items: start; }
+    .about-aside { background: var(--soft); padding: 31px; border-left: 3px solid var(--gold); }
+    .about-aside p { margin: 0; color: #40574c; font: 500 21px/1.55 var(--serif); }
+    .about-copy p { color: var(--muted); font-size: 15px; }
+    .expertise-section { background: #eef0e9; }
+    .cards { display: grid; grid-template-columns: repeat(4,1fr); gap: 15px; margin-top: 37px; }
+    .expertise-card { background: var(--white); padding: 25px 22px; min-height: 220px; border: 1px solid #e6e8df; transition: transform .2s, box-shadow .2s; }
+    .expertise-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .card-icon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; color: var(--green); background: #e8eee7; font-size: 18px; margin-bottom: 18px; }
+    .expertise-card h3 { font: 600 19px var(--serif); margin-bottom: 9px; }
+    .expertise-card p { color: var(--muted); font-size: 13px; line-height: 1.7; margin: 0; }
+    .journey-grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: 65px; margin-top: 35px; }
+    .journey-lead { color: var(--muted); font-size: 15px; }
+    .timeline { border-left: 1px solid #c9d0c7; padding-left: 29px; }
+    .timeline-item { position: relative; padding: 0 0 30px; }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-item:before { content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); left: -35px; top: 8px; box-shadow: 0 0 0 5px var(--paper); }
+    .timeline-item .label { color: #9b8050; text-transform: uppercase; font-size: 10px; letter-spacing: 1.6px; font-weight: 700; }
+    .timeline-item h3 { font: 600 21px var(--serif); margin: 5px 0 8px; }
+    .timeline-item p { color: var(--muted); font-size: 14px; margin: 0; }
+    .uk-section { background: var(--green); color: white; }
+    .uk-section .section-kicker { color: #d8c39a; }
+    .uk-section .section-intro { color: #d8e2da; }
+    .uk-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; align-items: center; margin-top: 35px; }
+    .uk-panel blockquote { margin: 0; padding: 27px 30px; border-left: 2px solid #c4a878; background: rgba(255,255,255,.07); font: 500 23px/1.5 var(--serif); color: #f3eee4; }
+    .uk-details p { color: #d8e2da; font-size: 14px; }
+    .uk-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .uk-tags span { border: 1px solid rgba(255,255,255,.24); color: #f2eee5; padding: 7px 10px; font-size: 11px; border-radius: 3px; }
+    .credentials-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 34px; }
+    .credential-box { border: 1px solid var(--line); background: var(--white); padding: 27px; }
+    .credential-box h3 { font: 600 20px var(--serif); margin-bottom: 9px; }
+    .credential-box p { color: var(--muted); font-size: 13px; margin: 0; }
+    .credential-note { margin-top: 18px; color: #8b7651; font-size: 12px; }
+    .writing-section { background: #f0eee7; }
+    .writing-card { display: grid; grid-template-columns: .7fr 1.3fr; background: var(--white); border: 1px solid var(--line); margin-top: 32px; }
+    .writing-art { min-height: 245px; background: linear-gradient(145deg, #19352f, #52715e); display: grid; place-items: center; color: #e8d9b8; font: 600 34px var(--serif); text-align: center; padding: 25px; }
+    .writing-copy { padding: 32px; align-self: center; }
+    .writing-copy .section-kicker { margin-bottom: 9px; }
+    .writing-copy h3 { font: 600 26px/1.25 var(--serif); margin-bottom: 10px; }
+    .writing-copy p { color: var(--muted); font-size: 14px; }
+    .text-link { color: var(--green-2); font-size: 13px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #b6c3b8; padding-bottom: 4px; }
+    .contact-section { text-align: center; }
+    .contact-section .section-intro { margin: 0 auto 26px; }
+    .contact-links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .contact-links .button { background: var(--green); color: white; }
+    .contact-links .secondary { background: transparent; color: var(--green); border: 1px solid #b9c5bb; }
+    footer { padding: 25px 0; border-top: 1px solid var(--line); color: #78847d; font-size: 12px; }
+    .footer-row { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    @media (max-width: 900px) {
+      nav { gap: 13px; }
+      nav a { font-size: 12px; }
+      .hero-grid { gap: 30px; }
+      .cards { grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 32px, 560px); }
+      .nav-row { padding: 15px 0; align-items: flex-start; flex-direction: column; gap: 12px; }
+      nav { justify-content: flex-start; gap: 10px 16px; }
+      .hero-grid, .about-grid, .journey-grid, .uk-panel, .writing-card { grid-template-columns: 1fr; }
+      .hero-grid { padding: 65px 0 70px; }
+      .portrait-frame { justify-self: start; width: 190px; aspect-ratio: 1/1; }
+      .portrait-note { text-align: left; }
+      .cred-grid { grid-template-columns: repeat(2,1fr); }
+      .cred-item { padding: 17px 10px; border-bottom: 1px solid var(--line); }
+      .cred-item:first-child { padding-left: 10px; }
+      .cred-item:nth-child(2) { border-right: 0; }
+      .cred-item:nth-child(3), .cred-item:nth-child(4) { border-bottom: 0; }
+      section { padding: 65px 0; }
+      .about-grid, .journey-grid { gap: 28px; }
+      .cards { grid-template-columns: 1fr; }
+      .expertise-card { min-height: auto; }
+      .credentials-grid { grid-template-columns: 1fr; }
+      .writing-art { min-height: 170px; }
+      .writing-copy { padding: 25px; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Richu Jose home">RJ<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#journey">Journey</a>
-      <a href="#interests">Beyond work</a>
-      <a href="blog.html">My Writings</a>
-      <a href="blog.html">My Writings</a>
-      <a class="nav-contact" href="https://www.linkedin.com/in/richu-jose-uk/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
-    </nav>
+    <div class="wrap nav-row">
+      <a class="brand" href="#home">Richu Jose<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#journey">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#international">Global perspective</a>
+        <a href="blog.html">My Writings</a>
+        <a class="nav-cta" href="#connect">Connect</a>
+      </nav>
+    </div>
   </header>
 
   <main>
     <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> A personal space</p>
-        <h1>Richu<br><em>Jose.</em></h1>
-        <p class="hero-lede">People, progress &amp; perspectives.</p>
-        <p class="hero-intro">An MBA-qualified professional working across HR, administration and business operations, with experience coordinating people, production resources, planning engineers, quality systems and cross-functional improvement. I value practical collaboration and meaningful connections that help people and businesses move forward.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#about">Explore my story <span>↘</span></a>
-          <a class="text-link" href="https://www.linkedin.com/in/richu-jose-uk/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span>↗</span></a>
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Professional profile · United Kingdom</div>
+          <h1>People. Operations. Excellence.</h1>
+          <p class="hero-lead">Bringing together experience across HR, People Operations, Quality Control, Planning and business operations — with an international perspective and a commitment to better workplaces, stronger processes and meaningful results.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#expertise">Explore my expertise <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="https://www.linkedin.com/in/richu-jose-uk/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+          </div>
+        </div>
+        <div>
+          <div class="portrait-frame">
+            <img src="profile.jpg" alt="Portrait of Richu Jose">
+          </div>
+          <div class="portrait-note">Experience · Perspective · Progress</div>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="photo-frame">
-          <div class="photo-glow"></div>
-          <img class="profile-photo" src="profile.jpg" alt="Portrait of Richu Jose"
-               onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';">
-          <div class="photo-fallback" id="photoFallback"><span>RJ</span><small>PROFILE PHOTO</small></div>
-          <div class="photo-caption"><span>BASED IN</span><strong>United Kingdom</strong></div>
-        </div>
-        <div class="vertical-note">CURIOUS BY NATURE&nbsp; · &nbsp;CONNECTED BY PEOPLE</div>
-      </div>
-      <div class="hero-bottom"><span>HR &amp; Administration</span><span>Business Operations</span><span>Continuous Improvement</span></div>
     </section>
 
-    <section class="intro-section section-pad" id="about">
-      <div class="section-label"><span>01</span> A little about me</div>
-      <div class="intro-grid">
-        <h2>Bringing people<br>and processes<br><em>together.</em></h2>
-        <div class="intro-text">
-          <p class="large-copy">I am an MBA-qualified professional with international experience spanning HR and administration, business operations, production and resource planning coordination, project support and quality management systems.</p>
-          <p>In my current role as Manager – HR &amp; Administration at BLE Lighting &amp; Power Ltd, I work across people, administration and operational priorities. This includes coordinating workforce and resource requirements with planning engineers, supporting production and project schedules, maintaining controlled quality and environmental management documentation, preparing for audits, and following up improvement actions.</p>
-          <p>I value practical thinking, clear communication and the small improvements that make a lasting difference. This website is a place to share my professional journey, personal interests and writing.</p>
-        </div>
+    <div class="cred-strip">
+      <div class="wrap cred-grid">
+        <div class="cred-item"><strong>People</strong><span>HR & workforce focus</span></div>
+        <div class="cred-item"><strong>Operations</strong><span>Planning & coordination</span></div>
+        <div class="cred-item"><strong>Quality</strong><span>Standards & process control</span></div>
+        <div class="cred-item"><strong>International</strong><span>Cross-cultural perspective</span></div>
       </div>
-      <div class="stat-row">
-        <div><strong>HR</strong><span>People &amp; culture</span></div>
-        <div><strong>Ops</strong><span>Business coordination</span></div>
-        <div><strong>QMS</strong><span>Quality &amp; improvement</span></div>
-        <div><strong>Global</strong><span>Cross-cultural experience</span></div>
-      </div>
-    </section>
+    </div>
 
-    <section class="current-section section-pad">
-      <div class="current-card">
-        <div class="current-top"><span class="pill"><i></i> CURRENT CHAPTER</span><span>JAN 2023 — PRESENT</span></div>
-        <p class="current-kicker">BLE Lighting &amp; Power Ltd · Sheffield, UK</p>
-        <h2>Manager – HR &amp;<br><em>Administration</em></h2>
-        <p>Working across people, production and operational priorities to support coordinated delivery, effective resource use, quality standards and continual improvement.</p>
-        <div class="current-focus">
-          <div><span>01</span> HR strategy &amp; employee lifecycle</div>
-          <div><span>02</span> Administration &amp; operational support</div>
-          <div><span>03</span> Quality systems, audits &amp; corrective actions</div>
-          <div><span>04</span> Production planning &amp; planning-engineer coordination</div>
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="section-kicker">01 · About</div>
+          <h2 class="section-title">A people-focused professional with an operational mindset.</h2>
+          <div class="about-aside"><p>“Strong organisations are built when people, processes and purpose work well together.”</p></div>
+        </div>
+        <div class="about-copy">
+          <p>My professional journey has brought together people-related responsibilities and the practical disciplines that keep organisations moving: planning, coordination, quality and operational delivery.</p>
+          <p>I value clear communication, thoughtful people practices, consistent standards and well-organised processes. I enjoy connecting the human side of work with the systems and routines that support reliable performance.</p>
+          <p>This website is a reflection of my professional interests, experience and ongoing development. It is intended to offer a broader picture than a traditional, employer-by-employer CV.</p>
         </div>
       </div>
-      <div class="current-aside">
-        <p class="eyebrow">What guides my work</p>
-        <h3>People first.<br>Progress always.</h3>
-        <p>I enjoy working across teams, understanding different perspectives and finding practical ways to support better outcomes.</p>
-        <div class="aside-mark">“</div>
+    </section>
+
+    <section class="expertise-section" id="expertise">
+      <div class="wrap">
+        <div class="section-kicker">02 · Professional expertise</div>
+        <h2 class="section-title">A connected set of capabilities.</h2>
+        <p class="section-intro">My areas of focus sit at the intersection of people, process, quality and delivery.</p>
+        <div class="cards">
+          <article class="expertise-card">
+            <div class="card-icon" aria-hidden="true">♧</div>
+            <h3>HR & People Operations</h3>
+            <p>People processes, employee experience, workforce coordination, communication and practical support for effective teams.</p>
+          </article>
+          <article class="expertise-card">
+            <div class="card-icon" aria-hidden="true">◷</div>
+            <h3>Planning & Coordination</h3>
+            <p>Planning activities, scheduling, resource coordination, workflow organisation and keeping priorities aligned.</p>
+          </article>
+          <article class="expertise-card">
+            <div class="card-icon" aria-hidden="true">◇</div>
+            <h3>Quality Control</h3>
+            <p>Quality-focused working practices, process checks, consistency, attention to detail and continuous improvement.</p>
+          </article>
+          <article class="expertise-card">
+            <div class="card-icon" aria-hidden="true">↗</div>
+            <h3>Business Operations</h3>
+            <p>Cross-functional working, operational support, process discipline and a practical focus on dependable outcomes.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="journey-section section-pad" id="journey">
-      <div class="section-label"><span>02</span> Professional journey</div>
-      <div class="section-heading">
-        <h2>A journey shaped<br>by <em>experience.</em></h2>
-        <p>Different organisations, teams and responsibilities have helped shape a broad, people-centred view of business.</p>
+    <section id="journey">
+      <div class="wrap">
+        <div class="section-kicker">03 · Experience journey</div>
+        <h2 class="section-title">Experience shaped by people and processes.</h2>
+        <div class="journey-grid">
+          <p class="journey-lead">Rather than presenting a list of employers, this journey highlights the professional themes that have shaped my experience and the capabilities I continue to develop.</p>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="label">Professional foundations</div>
+              <h3>Building practical experience</h3>
+              <p>Developing a grounding in people-related responsibilities, coordination and the day-to-day disciplines that support effective operations.</p>
+            </article>
+            <article class="timeline-item">
+              <div class="label">Broader responsibilities</div>
+              <h3>Connecting people, quality and planning</h3>
+              <p>Expanding professional experience across HR and People Operations, Quality Control, planning and operational coordination.</p>
+            </article>
+            <article class="timeline-item">
+              <div class="label">International exposure</div>
+              <h3>Learning across working environments</h3>
+              <p>Building perspective through international professional exposure, adapting to different working practices and valuing collaboration across cultures.</p>
+            </article>
+            <article class="timeline-item">
+              <div class="label">Current chapter · United Kingdom</div>
+              <h3>Continuing the journey in the UK</h3>
+              <p>Bringing a people-and-operations perspective to my current professional chapter in the United Kingdom, while continuing to learn and contribute in a new environment.</p>
+            </article>
+          </div>
+        </div>
       </div>
-      <div class="timeline">
-        <article class="timeline-item featured">
-          <div class="timeline-date">2023 — NOW</div>
-          <div class="timeline-content"><h3>Manager – HR &amp; Administration</h3><p class="company">BLE Lighting &amp; Power Ltd · Sheffield, UK</p><p>HR and administration leadership, workforce planning, employee relations, business operations, coordination with planning engineers, production and resource schedules, project documentation, ISO 9001 and ISO 14001 systems, audit preparation and continual improvement.</p></div>
-          <span class="timeline-dot"></span>
+    </section>
+
+    <section class="uk-section" id="international">
+      <div class="wrap">
+        <div class="section-kicker">04 · International perspective</div>
+        <h2 class="section-title">A wider outlook. A grounded approach.</h2>
+        <p class="section-intro">International exposure adds perspective: it encourages adaptability, respect for different ways of working and an appreciation of how people and operations come together in different environments.</p>
+        <div class="uk-panel">
+          <blockquote>“Good work travels across borders when it is built on respect, clarity and a willingness to keep learning.”</blockquote>
+          <div class="uk-details">
+            <p><strong>My current UK chapter</strong></p>
+            <p>Now continuing my professional journey in the United Kingdom. My focus remains on people, operational coordination, quality-minded work and continuous development. I share my professional profile and perspectives here, while LinkedIn is the best place to connect about my current role and experience.</p>
+            <div class="uk-tags">
+              <span>Adaptability</span><span>Cross-cultural collaboration</span><span>People focus</span><span>Operational discipline</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <div class="wrap">
+        <div class="section-kicker">05 · Credentials & continuous learning</div>
+        <h2 class="section-title">Professional standards. Ongoing development.</h2>
+        <p class="section-intro">I value continuous learning and the professional standards that strengthen people practices, quality and operational performance.</p>
+        <div class="credentials-grid">
+          <article class="credential-box">
+            <h3>Certifications & qualifications</h3>
+            <p>I value recognised learning and professional qualifications that strengthen practical knowledge, support high standards and contribute to continuous development.</p>
+            <div class="credential-note">For a complete and up-to-date record of qualifications, please connect with me on LinkedIn.</div>
+          </article>
+          <article class="credential-box">
+            <h3>Professional learning</h3>
+            <p>Ongoing interest in people operations, quality practices, planning, process improvement and the evolving expectations of modern workplaces.</p>
+            <div class="credential-note">Learning is a continuous part of professional growth.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="writing-section" id="writings">
+      <div class="wrap">
+        <div class="section-kicker">06 · Perspectives & writings</div>
+        <h2 class="section-title">Beyond the professional title.</h2>
+        <p class="section-intro">A space for reflections on life, kindness, personal growth and the ideas that shape how we work and live.</p>
+        <article class="writing-card">
+          <div class="writing-art">Thoughts<br>& Perspectives</div>
+          <div class="writing-copy">
+            <div class="section-kicker">Featured writing · First article</div>
+            <h3>The World Needs More Beautiful Minds</h3>
+            <p>A reflection on life, kindness and the beauty of being human — and a reminder that meaningful success includes the positive difference we make to others.</p>
+            <a class="text-link" href="blog.html">Read the article →</a>
+          </div>
         </article>
-        <article class="timeline-item">
-          <div class="timeline-date">2021 — 2022</div>
-          <div class="timeline-content"><h3>Senior Manager – HR &amp; Administration</h3><p class="company">Chiri Labs Pvt. Ltd. · Cochin, India</p><p>HR policy development, recruitment, compensation and benefits, learning initiatives and HR metrics.</p></div>
-          <span class="timeline-dot"></span>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">2019 — 2021</div>
-          <div class="timeline-content"><h3>Regional Manager – HR</h3><p class="company">Jas Culinary Specialities Pvt. Ltd. (Paragon Restaurant) · Cochin, India</p><p>Regional HR coordination across four business units, workforce planning, employee relations, payroll inputs and people development.</p></div>
-          <span class="timeline-dot"></span>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">2017 — 2019</div>
-          <div class="timeline-content"><h3>HR Manager</h3><p class="company">Azent Facility Management Pvt. Ltd. · Cochin, India</p><p>HR policies and programmes, training, performance appraisals, compliance support and employee relations.</p></div>
-          <span class="timeline-dot"></span>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">2015 — 2017</div>
-          <div class="timeline-content"><h3>HR Assistant Manager</h3><p class="company">Citrus Retreats Pvt. Ltd. &amp; Vimingo Consulting Pvt. Ltd. · India</p><p>Recruitment support, onboarding, payroll, benefits administration, employee records and HR reporting.</p></div>
-          <span class="timeline-dot"></span>
-        </article>
       </div>
     </section>
 
-    <section class="capabilities-section section-pad">
-      <div class="section-label"><span>03</span> Areas of experience</div>
-      <h2>Connected skills.<br><em>Practical impact.</em></h2>
-      <div class="capability-grid">
-        <div class="capability"><span>01</span><h3>People &amp; HR</h3><p>HR operations, recruitment, workforce planning, employee relations, engagement, training and development.</p></div>
-        <div class="capability"><span>02</span><h3>Production &amp; resource planning</h3><p>Coordinating workforce and resource requirements with planning engineers, monitoring schedules and supporting project and production delivery.</p></div>
-        <div class="capability"><span>03</span><h3>Quality management &amp; control</h3><p>ISO 9001 and ISO 14001 systems, controlled documentation, audit preparation, non-conformance follow-up, corrective actions and continual improvement.</p></div>
-        <div class="capability"><span>04</span><h3>Business operations</h3><p>Administration, procurement and supplier coordination, inventory and logistics support, reporting and operational efficiency.</p></div>
-        <div class="capability"><span>05</span><h3>Project &amp; planning coordination</h3><p>Cross-department project coordination, project documentation, resource schedules, progress monitoring, meetings and reporting.</p></div>
-        <div class="capability"><span>06</span><h3>Finance &amp; systems support</h3><p>Xero support, debtor and creditor control, invoicing, reconciliation, CRM information and business-system coordination.</p></div>
+    <section class="contact-section" id="connect">
+      <div class="wrap">
+        <div class="section-kicker">07 · Connect</div>
+        <h2 class="section-title">Let's connect professionally.</h2>
+        <p class="section-intro">For professional conversations, collaboration and networking, please connect with me on LinkedIn.</p>
+        <div class="contact-links">
+          <a class="button" href="https://www.linkedin.com/in/richu-jose-uk/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+          <a class="button secondary" href="blog.html">Explore my writings →</a>
+        </div>
       </div>
-    </section>
-
-    <section class="software-section section-pad" id="software">
-      <div class="section-label"><span>04</span> Digital tools &amp; software</div>
-      <div class="section-heading">
-        <h2>Confident with the<br><em>tools of the trade.</em></h2>
-        <p>A practical software toolkit supporting people operations, finance, customer relationships, planning, collaboration and creative work.</p>
-      </div>
-      <div class="software-grid">
-        <article class="software-card"><span>PEOPLE &amp; HR</span><h3>BrightHR</h3><p>HR administration and employee processes</p></article>
-        <article class="software-card"><span>FINANCE &amp; ACCOUNTS</span><h3>Xero · Sage · Tally 9 ERP</h3><p>Accounting and business finance support</p></article>
-        <article class="software-card"><span>CRM &amp; BUSINESS SYSTEMS</span><h3>HubSpot CRM</h3><p>Customer and stakeholder information management</p></article>
-        <article class="software-card"><span>PLANNING &amp; COLLABORATION</span><h3>Smartsheet · SharePoint</h3><p>Work coordination, information sharing and document collaboration</p></article>
-        <article class="software-card"><span>PRODUCTIVITY</span><h3>Microsoft 365</h3><p>Microsoft 365 applications and productivity tools</p></article>
-        <article class="software-card"><span>INVENTORY &amp; OPERATIONS</span><h3>Unleashed</h3><p>Inventory management and operational information</p></article>
-        <article class="software-card"><span>CREATIVE &amp; DIGITAL</span><h3>Web &amp; graphic design software</h3><p>Tools for website and visual-content creation</p></article>
-      </div>
-    </section>
-
-    <section class="interests-section section-pad" id="interests">
-      <div class="section-label"><span>05</span> Beyond the workplace</div>
-      <div class="interests-heading"><h2>Curiosity keeps<br>life <em>interesting.</em></h2><p>Some of the things I enjoy are also the things that keep me learning, open-minded and connected.</p></div>
-      <div class="interest-grid">
-        <article class="interest-card writing"><div class="interest-number">01 / CREATE</div><div class="interest-icon">✍</div><h3>Content writing</h3><p>Exploring ideas, sharing perspectives and turning thoughts into words. A space for creativity, reflection and expression.</p><span class="interest-word">WORDS</span></article>
-        <article class="interest-card travel"><div class="interest-number">02 / EXPLORE</div><div class="interest-icon">↗</div><h3>Travelling</h3><p>Discovering places, cultures and experiences — and appreciating the different stories every destination holds.</p><span class="interest-word">PLACES</span></article>
-        <article class="interest-card people"><div class="interest-number">03 / CONNECT</div><div class="interest-icon">◎</div><h3>Connecting with people</h3><p>Meeting people from different locations, learning from their experiences and building meaningful connections.</p><span class="interest-word">PEOPLE</span></article>
-      </div>
-    </section>
-
-    <section class="education-section section-pad">
-      <div class="section-label"><span>06</span> Learning &amp; development</div>
-      <div class="education-grid">
-        <div><p class="eyebrow">Education</p><h2>MBA in Logistics &amp;<br><em>Supply Chain Management</em></h2><p class="education-meta">University of Sunderland, London, UK · 2013–2015</p><span class="merit">PASSED WITH MERIT</span></div>
-        <div class="cert-list"><p class="eyebrow">Certifications</p><ul><li>Human Resource Management <span>2022</span></li><li>ISO 9001 – Quality Management System <span>2023</span></li><li>Fire Safety Awareness and Warden Duties <span>2023</span></li><li>Health and Safety Responsibilities <span>2024</span></li><li>ISO 14001 – Environmental Management System <span>2024</span></li><li>First Aid Certification <span>2024</span></li></ul></div>
-      </div>
-      <div class="languages"><span>LANGUAGES</span><p>English · Malayalam · Hindi · Tamil · Arabic</p></div>
-    </section>
-
-    <section class="contact-section section-pad" id="contact">
-      <div class="contact-orbit orbit-one"></div><div class="contact-orbit orbit-two"></div>
-      <p class="eyebrow">A conversation can start anywhere</p>
-      <h2>Let's connect<br><em>and exchange ideas.</em></h2>
-      <p class="contact-copy">Whether it is a shared interest, a fresh perspective or simply a good conversation, I would be glad to connect.</p>
-      <a class="email-link linkedin-link" href="https://www.linkedin.com/in/richu-jose-uk/" target="_blank" rel="noopener noreferrer">Connect with me on LinkedIn <span>↗</span></a>
-      <p class="contact-note">Visit my LinkedIn profile for professional connections and conversations</p>
     </section>
   </main>
 
-  <footer><a class="wordmark" href="#home">RJ<span>.</span></a><p>© <span id="year"></span> Richu Jose. A personal space for ideas and connections.</p><a href="https://www.linkedin.com/in/richu-jose-uk/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></footer>
-  <script src="script.js"></script>
+  <footer>
+    <div class="wrap footer-row">
+      <span>© <span id="year">2026</span> Richu Jose. All rights reserved.</span>
+      <span>People · Operations · Excellence</span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
