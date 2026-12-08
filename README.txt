@@ -36,3 +36,10 @@ SECURITY AND PRIVACY
 
 SOCIAL MEDIA
 Once the website is live, add its URL to LinkedIn under Contact Info / Website and to Instagram under Edit Profile -> Links.
+
+WEBSITE UPDATES
+- The Get in touch / Connect links now open Richu Jose's LinkedIn profile: https://www.linkedin.com/in/richu-jose-uk/
+- The public page no longer displays the work email address.
+- Added further coverage of production/resource planning, planning-engineer coordination, quality management systems, quality-control coordination, project delivery and business operations.
+- Added the software list supplied by Richu: BrightHR, Xero, HubSpot CRM, Sage, Smartsheet, SharePoint, Microsoft 365, Unleashed, Tally 9 ERP and web/graphic design software.
+- To publish these updates, upload the revised index.html and styles.css to the existing GitHub repository and commit the changes.
